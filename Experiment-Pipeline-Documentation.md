@@ -1,0 +1,1 @@
+The purpose of the architecture of this project 
