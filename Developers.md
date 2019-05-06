@@ -1,1 +1,1 @@
-Developers instructions
+After reading this a developers should be able to develop new reusable modules for the framework.
