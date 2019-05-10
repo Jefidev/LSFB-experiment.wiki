@@ -1,14 +1,8 @@
-# Documentation of the experiment pipeline architecture
+# Machine Learning Experimentation Pipeline
 
-In order to quickly run, modify and analyse machine learning experiments
-I designed this architecture enabling everyone to use existing module in order
-to design their own experiment and train their own models properly.
+Creating complex machine learning model could be time consuming. Oftenly all the experiments are made in a standalone python script making code reutilisation complicated and leading to undecipherable script. In order to avoid that, we proposed a conceptual framework that could be use in any language and with any technologies. 
 
-In order to enrich the framwork developpers could also create new module.
+This git repository provide an implementation of this framework with the language python. The main idea is to provide a structure with the right level of abstraction enabling everyone to add code for their own experiment and to easily change the parameters and module used for the experiment by editing a configuration file.
 
-This documentation will explain to developer how to develop new module and how to integrate
-them in the architecture.
-
-In order to facilitate all the code reuse of the existing module, all of them
-are documented.
+# Structure of an Experiment
 
