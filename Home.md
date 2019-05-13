@@ -16,3 +16,6 @@ In machine learning, an experiment contains always de same steps and all the ste
 * **Model Testing** : Evaluate the test set,
 * **Result Analysis** : Step that will take the prediction of the model on the test set and compute metrics, visualizations
 
+Not every steps are 
+
+## Data workflow and checkpoints
