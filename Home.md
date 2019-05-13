@@ -18,4 +18,4 @@ In machine learning, an experiment contains always de same steps and all the ste
 
 Not every steps are 
 
-## Data workflow and checkpoints
+## Data flow and checkpoints
