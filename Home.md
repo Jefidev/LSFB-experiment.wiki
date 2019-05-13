@@ -7,6 +7,7 @@ This git repository provide an implementation of this framework with the languag
 ## Structure of an Experiment
 
 In machine learning, an experiment contains always de same steps and all the steps are following each others.
+
 ![Pipeline machine learning](https://image.noelshack.com/fichiers/2019/20/1/1557740631-ml-pipeline.png) 
 
 * **Data preprocessing** : the step were the raw data are tranformed in order to be fed into a model,
