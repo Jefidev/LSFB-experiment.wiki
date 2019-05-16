@@ -21,6 +21,7 @@ The configuration file will also contains information about the steps that will 
 {
   "randomstate": 42,
   "experiment_name": "foo",
+
   "data_processing": {...},
   "train_test_split": {...},
   "model": {...},
@@ -34,3 +35,32 @@ The configuration file will also contains information about the steps that will 
 | **train_test_split** | Configuration for the train test split  step|
 | **model** |Configuration for the model training and testing |
 | **result_analysis** | Configuration for the analysis of the result |
+
+The content of these configuration block are explicited in the following section :
+* Data Processing
+* Train/Test split
+* Model
+* Result Analysis
+
+# Running an Experiment
+
+First you need to clone or fork this repositor. The structure you will find is the following : 
+
+.
++-- _config.yml
++-- _drafts
+|   +-- begin-with-the-crazy-ideas.textile
+|   +-- on-simplicity-in-technology.markdown
++-- _includes
+|   +-- footer.html
+|   +-- header.html
++-- _layouts
+|   +-- default.html
+|   +-- post.html
++-- _posts
+|   +-- 2007-10-29-why-every-programmer-should-play-nethack.textile
+|   +-- 2009-04-26-barcamp-boston-4-roundup.textile
++-- _data
+|   +-- members.yml
++-- _site
++-- index.html
