@@ -58,4 +58,14 @@ First you need to clone or fork this repositor. The structure you will find is t
 | **train_test_split** | Folder containing all the train test split module implemented. |
 | **utils** | Here is the good place to store some of your custom classes or function |
 
+[_Pipenv_](https://github.com/pypa/pipenv) is use to manage the virtual env and dependencies. In order to install all the required library you can run a :
+
+```
+pipenv install
+```
+In order to run a experiment, you have to modify the configuration file in order to describe the experiment you want to run. Then you could launch it by doing : 
+
+```
+pipenv run python main.py
+```
 
