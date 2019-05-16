@@ -46,23 +46,16 @@ The content of these configuration block are explicited in the following section
 
 First you need to clone or fork this repositor. The structure you will find is the following : 
 
-```
-.
-+-- builders
-+-- data_sequence
-+-- experiments
-+-- models
-|   +-- base_model.py
-+-- preprocessing
-|   +-- base_preprocessing.py
-+-- ressources
-|   +-- config.json
-+-- results_analysis
-|   +-- base_results_analysis.py
-+-- train_test_split
-|   +-- base_splitter.py
-+-- utils
-+-- Pipefile
-+-- main.py
-```
+| **Element**        | **Description** |
+|--------------|-------------|
+| **builders** | Directory containing all the pipeline_builders. Pipeline builders is where the configuration file is read in order to create all the needed ressources to run the experiment. The default one is, usually, enough|
+| **data_sequence** | Store all the object representing a train or a test set. In Keras you will use the [sequence](https://keras.io/utils/) object in order to implement them|
+| **experiments** |Folder where the results of each of your experiments will be saved. It is also a good place for storing jupyter-notebooks|
+| **models** | Folder containing all the model module implemented. |
+| **preprocessing** | Folder containing all the preprocessing module implemented. |
+| **ressources** | Folder containing the _config.json_ file describing the experiment to run|
+| **results_analysis** | Folder containing all the analysis module implemented. |
+| **train_test_split** | Folder containing all the train test split module implemented. |
+| **utils** | Here is the good place to store some of your custom classes or function |
+
 
