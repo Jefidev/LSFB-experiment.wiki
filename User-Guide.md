@@ -30,7 +30,7 @@ The configuration file will also contains information about the steps that will 
 
 | **Field**        | **Description** |
 |--------------|-------------|
-| **data_processing** |     |
-| **train_test_split** |       |
-| **model** |       |
-| **result_analysis** |       |
+| **data_processing** | Configuration for the preprocessing step|
+| **train_test_split** | Configuration for the train test split  step|
+| **model** |Configuration for the model training and testing |
+| **result_analysis** | Configuration for the analysis of the result |
