@@ -27,3 +27,10 @@ The configuration file will also contains information about the steps that will 
   "result_analysis": {...},
 }
 ```
+
+| **Field**        | **Description** |
+|--------------|-------------|
+| **data_processing** |     |
+| **train_test_split** |       |
+| **model** |       |
+| **result_analysis** |       |
