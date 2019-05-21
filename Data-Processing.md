@@ -26,3 +26,8 @@ Documentation for each data preprocessing module available.
 **Process** : All gif will be loaded and the image in the middle of the GIF will be extraced
 
 **Output** : An image for all the GIF provided in input along with a CSV containing the path of each images and their label.
+
+Classpath:
+```
+preprocessing.middle_image.MiddleImage
+```
