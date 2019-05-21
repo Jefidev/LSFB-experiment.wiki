@@ -27,7 +27,7 @@ Documentation for each data preprocessing module available.
 
 **Output** : An image for all the GIF provided in input along with a CSV containing the path of each images and their label.
 
-Classpath:
+**Classpath**:
 ```
 preprocessing.middle_image.MiddleImage
 ```
