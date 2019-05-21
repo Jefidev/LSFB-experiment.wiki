@@ -37,7 +37,7 @@ The configuration file will also contains information about the steps that will 
 | **result_analysis** | Configuration for the analysis of the result |
 
 The content of these configuration block are explicited in the following section :
-* Data Processing
+* [Data Preprocessing](https://github.com/Jefidev/LFSB-experiment/wiki/Data-Processing)
 * Train/Test split
 * Model
 * Result Analysis
