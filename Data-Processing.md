@@ -13,8 +13,14 @@ data_processing:{
 
 | **Field**        | **Description** |
 |--------------|-------------|
-| **input_dir** |  |
-| **output_dir** |    |
-| **classpath** |    |
+| **input_dir** | Directory containing the needed data for the task|
+| **output_dir** | Directory where the results will be saved|
+| **classpath** | Path of the class to use for the preprocessing |
 
 # Module
+Documentation for each data preprocessing module available.
+
+## MiddleImage
+**Input** : Directory of GIF images where each differents GIF are located in a folder named as their label
+**Process** : All gif will be loaded and the image in the middle of the GIF will be extraced
+**Output** : 
