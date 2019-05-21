@@ -21,6 +21,8 @@ data_processing:{
 Documentation for each data preprocessing module available.
 
 ## MiddleImage
-**Input** : Directory of GIF images where each differents GIF are located in a folder named as their label
+**Input** : Directory of GIF images where each differents GIF are located in a folder named as their label.
+
 **Process** : All gif will be loaded and the image in the middle of the GIF will be extraced
-**Output** : 
+
+**Output** : An image for all the GIF provided in input along with a CSV containing the path of each images and their label.
