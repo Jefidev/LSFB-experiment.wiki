@@ -2,4 +2,5 @@
 * [User Guide](https://github.com/Jefidev/LSFB-experiment/wiki/User-Guide)
 * * [Data Preprocessing](https://github.com/Jefidev/LSFB-experiment/wiki/Data-Processing)
 * * [Train/Test Split](https://github.com/Jefidev/LSFB-experiment/wiki/Train-Test-Split)
+* * [Model](https://github.com/Jefidev/LSFB-experiment/wiki/Model)
 * [Developer Guide](https://github.com/Jefidev/LSFB-experiment/wiki/Developers)
