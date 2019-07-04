@@ -26,11 +26,11 @@ The class also use the **randomstate** value declared at the root of the configu
 Documentation for each Train Test Split module available.
 
 ## TripletLossSplitter
-**Input** : Directory of GIF images where each differents GIF are located in a folder named as their label.
+**Input**: Directory containing the images to process and a CSV called _label.csv_ containing a column with the path of the images and the label of the images. 
 
-**Process** : All gif will be loaded and the image in the middle of the GIF will be extraced
+**Process**: Sample images for the training set. The remaining images are used in order to create a test set.
 
-**Output** : An image for all the GIF provided in input along with a CSV containing the path of each images and their label.
+**Output**: A training set for triplet loss model (containing triplet of images) and a test set. Those classes are available in two member variable of the class called _train_ and _test_
 
 **Classpath**:
 ```
